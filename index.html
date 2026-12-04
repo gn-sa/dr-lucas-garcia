@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lucas Garcia Advogado | Trabalhista, Previdenciário INSS e Cível em Itapevi/SP</title>
+  <meta name="description" content="Lucas Garcia Advogado — Especialista em Direito Trabalhista, Previdenciário INSS e Cível em Itapevi/SP e todo o Brasil. Nota 5,0 com 147 avaliações no Google." />
+  <link rel="icon" type="image/png" href="logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --onyx: #111315;
+      --onyx-soft: #1B1F23;
+      --gold: #C8A253;
+      --gold-dark: #9D7B33;
+      --ivory: #FAF9F6;
+      --ivory-alt: #F0EDE6;
+      --white: #FFFFFF;
+      --ink: #14171A;
+      --ink-muted: #555A60;
+      --wa: #1B7A43;
+      --wa-hover: #145E33;
+      --border: rgba(17, 19, 21, 0.11);
+      --border-strong: rgba(17, 19, 21, 0.22);
+      --radius: 8px;
+      --shadow-sm: 0 4px 16px rgba(17, 19, 21, 0.06);
+      --shadow-lg: 0 24px 52px rgba(10, 12, 14, 0.22);
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      --container: 1200px;
+      --transition: 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: var(--ivory);
+      color: var(--ink);
+    }
+
+    body {
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      color: var(--ink);
+      background-color: var(--ivory);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 22px;
+      height: 1.5px;
+      background-color: var(--gold);
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.1rem, 3.8vw, 3.2rem);
+      font-weight: 600;
+      line-height: 1.08;
+      letter-spacing: -0.015em;
+      color: var(--onyx);
+    }
+
+    .section-title em {
+      font-style: italic;
+      color: var(--gold-dark);
+      font-weight: 500;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 24px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border-radius: var(--radius);
+      transition: all var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn-gold {
+      background-color: var(--gold);
+      color: var(--onyx);
+      border: 1px solid var(--gold);
+    }
+
+    .btn-gold:hover {
+      background-color: #D6B368;
+      transform: translateY(-1px);
+    }
+
+    .btn-wa {
+      background-color: var(--wa);
+      color: var(--white);
+      border: 1px solid var(--wa);
+    }
+
+    .btn-wa:hover {
+      background-color: var(--wa-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-onyx {
+      background-color: var(--onyx);
+      color: var(--ivory);
+      border: 1px solid var(--onyx);
+    }
+
+    .btn-onyx:hover {
+      background-color: var(--onyx-soft);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline-light {
+      background-color: transparent;
+      color: var(--ivory);
+      border: 1px solid rgba(250, 249, 246, 0.3);
+    }
+
+    .btn-outline-light:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    /* Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(17, 19, 21, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(200, 162, 83, 0.25);
+      color: var(--ivory);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand img {
+      width: 44px;
+      height: 44px;
+      border-radius: 6px;
+      border: 1px solid rgba(200, 162, 83, 0.45);
+      object-fit: cover;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.32rem;
+      font-weight: 600;
+      color: var(--ivory);
+    }
+
+    .brand-sub {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: rgba(250, 249, 246, 0.82);
+      transition: color var(--transition);
+    }
+
+    .nav-links a:hover { color: var(--gold); }
+
+    .mobile-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(250, 249, 246, 0.25);
+      border-radius: var(--radius);
+      color: var(--ivory);
+    }
+
+    /* Mobile Drawer */
+    .mobile-drawer {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background-color: var(--onyx);
+      color: var(--ivory);
+      padding: 28px 24px;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .mobile-drawer.open { display: flex; }
+
+    .mobile-drawer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding-bottom: 18px;
+    }
+
+    .mobile-drawer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      margin: 32px 0;
+    }
+
+    .mobile-drawer-links a {
+      font-family: var(--font-serif);
+      font-size: 1.9rem;
+      font-weight: 600;
+    }
+
+    /* Hero */
+    .hero {
+      background: radial-gradient(circle at 82% 22%, rgba(200, 162, 83, 0.14), transparent 45%),
+                  linear-gradient(135deg, #0B0C0E 0%, var(--onyx) 60%, var(--onyx-soft) 100%);
+      color: var(--ivory);
+      padding: 68px 0 84px;
+      border-bottom: 3px solid var(--gold);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .google-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(200, 162, 83, 0.4);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--ivory);
+      margin-bottom: 20px;
+    }
+
+    .google-stars {
+      color: #F4B400;
+      letter-spacing: 1px;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.7rem, 5vw, 4.2rem);
+      font-weight: 600;
+      line-height: 1.04;
+      margin-bottom: 18px;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--gold);
+      font-weight: 500;
+    }
+
+    .hero-desc {
+      font-size: 1.05rem;
+      color: rgba(250, 249, 246, 0.82);
+      max-width: 54ch;
+      margin-bottom: 30px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 40px;
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      padding-top: 26px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .metric-item strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      color: var(--gold);
+      line-height: 1.15;
+    }
+
+    .metric-item span {
+      font-size: 0.8rem;
+      color: rgba(250, 249, 246, 0.74);
+    }
+
+    .hero-visual {
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid rgba(200, 162, 83, 0.45);
+      box-shadow: var(--shadow-lg);
+      background-color: var(--onyx-soft);
+    }
+
+    .hero-visual img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .hero-visual-bar {
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-top: 1px solid rgba(200, 162, 83, 0.28);
+    }
+
+    .hero-visual-bar small {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--gold);
+      display: block;
+    }
+
+    .hero-visual-bar p {
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+
+    /* Sections */
+    .section {
+      padding: 88px 0;
+    }
+
+    .section-alt {
+      background-color: var(--ivory-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 42px;
+      flex-wrap: wrap;
+    }
+
+    .section-header p {
+      max-width: 48ch;
+      color: var(--ink-muted);
+      font-size: 0.98rem;
+    }
+
+    /* Practice Areas */
+    .areas-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .area-card {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .area-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(17, 19, 21, 0.09);
+    }
+
+    .area-tag {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--gold-dark);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .area-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      color: var(--onyx);
+      margin-bottom: 10px;
+      line-height: 1.18;
+    }
+
+    .area-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    .area-list li::before {
+      content: "• ";
+      color: var(--gold-dark);
+      font-weight: 700;
+    }
+
+    .area-link {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--wa);
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .area-link:hover { text-decoration: underline; }
+
+    /* Interactive 24h Triage */
+    .triage-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .triage-widget {
+      background-color: var(--white);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .triage-progress {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 16px;
+      margin-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .triage-step-label {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--gold-dark);
+      font-weight: 500;
+    }
+
+    .triage-dots {
+      display: flex;
+      gap: 8px;
+    }
+
+    .triage-dot {
+      width: 26px;
+      height: 4px;
+      border-radius: 2px;
+      background-color: var(--ivory-alt);
+    }
+
+    .triage-dot.active {
+      background-color: var(--gold);
+    }
+
+    .triage-panel { display: none; }
+    .triage-panel.active { display: block; }
+
+    .triage-q {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      color: var(--onyx);
+      margin-bottom: 16px;
+      line-height: 1.15;
+    }
+
+    .option-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .option-btn {
+      text-align: left;
+      padding: 13px 15px;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      background-color: var(--ivory);
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink);
+      transition: all var(--transition);
+    }
+
+    .option-btn:hover {
+      border-color: var(--gold-dark);
+    }
+
+    .option-btn.selected {
+      background-color: var(--onyx);
+      color: var(--gold);
+      border-color: var(--onyx);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 5px;
+      color: var(--onyx);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 14px;
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      color: var(--ink);
+      background-color: var(--ivory);
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--gold-dark);
+      background-color: var(--white);
+    }
+
+    .triage-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 16px;
+      gap: 12px;
+    }
+
+    /* Reviews */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .review-card {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .review-stars {
+      color: #F4B400;
+      font-size: 0.95rem;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    .review-card blockquote {
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+      line-height: 1.6;
+    }
+
+    .review-author strong {
+      display: block;
+      font-size: 0.92rem;
+      color: var(--onyx);
+    }
+
+    .review-author span {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--gold-dark);
+    }
+
+    /* Blog / Guide */
+    .article-feature {
+      margin-top: 36px;
+      background-color: var(--onyx);
+      color: var(--ivory);
+      border-radius: var(--radius);
+      padding: 32px 36px;
+      border-left: 4px solid var(--gold);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .article-feature small {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--gold);
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .article-feature h3 {
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      margin-bottom: 6px;
+    }
+
+    .article-feature p {
+      font-size: 0.92rem;
+      color: rgba(250, 249, 246, 0.78);
+      max-width: 58ch;
+    }
+
+    /* Contact & Hours */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .contact-card {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+
+    .contact-card small {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--gold-dark);
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .contact-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      color: var(--onyx);
+      margin-bottom: 10px;
+    }
+
+    .contact-card p,
+    .contact-card a {
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+      line-height: 1.65;
+    }
+
+    .hours-list {
+      list-style: none;
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      padding: 4px 0;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    /* Footer */
+    .footer {
+      background-color: var(--onyx);
+      color: rgba(250, 249, 246, 0.8);
+      padding: 52px 0 26px;
+      border-top: 2px solid var(--gold);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-brand {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      color: var(--ivory);
+      margin-bottom: 10px;
+    }
+
+    .footer h4 {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    .footer ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.9rem;
+    }
+
+    .footer ul a:hover { color: var(--gold); }
+
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.8rem;
+      color: rgba(250, 249, 246, 0.56);
+    }
+
+    /* Floating WhatsApp */
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 90;
+      background-color: var(--wa);
+      color: var(--white);
+      padding: 13px 20px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+      transition: transform var(--transition), background-color var(--transition);
+    }
+
+    .wa-float:hover {
+      background-color: var(--wa-hover);
+      transform: translateY(-2px);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      html { scroll-behavior: auto; }
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid,
+      .triage-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .areas-grid,
+      .reviews-grid,
+      .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links,
+      .nav-actions {
+        display: none;
+      }
+
+      .mobile-toggle {
+        display: inline-flex;
+      }
+
+      .areas-grid,
+      .reviews-grid,
+      .contact-grid,
+      .option-grid,
+      .form-row,
+      .footer-grid,
+      .hero-metrics {
+        grid-template-columns: 1fr;
+      }
+
+      .hero { padding: 44px 0 60px; }
+      .section { padding: 64px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand" aria-label="Lucas Garcia Advogado">
+        <img src="logo.png" alt="Monograma LG - Lucas Garcia Advogado" />
+        <div class="brand-text">
+          <span class="brand-name">Lucas Garcia</span>
+          <span class="brand-sub">Advogado &bull; Trabalhista, INSS e Cível</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li><a href="#atuacao">Áreas de Atuação</a></li>
+          <li><a href="#triagem">Pré-Atendimento</a></li>
+          <li><a href="#avaliacoes">Avaliações (5,0 ★)</a></li>
+          <li><a href="#contato">Localização &amp; Horários</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://wa.me/5511987703110?text=Ol%C3%A1%20Dr.%20Lucas%20Garcia%2C%20gostaria%20de%20tirar%20uma%20d%C3%BAvida%20jur%C3%ADdica." target="_blank" rel="noopener" class="btn btn-gold" style="padding:11px 18px; font-size:0.86rem;">
+          WhatsApp (11) 98770-3110
+        </a>
+      </div>
+
+      <button class="mobile-toggle" id="openMenuBtn" aria-label="Abrir menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div>
+      <div class="mobile-drawer-top">
+        <span class="brand-name">Lucas Garcia Advogado</span>
+        <button id="closeMenuBtn" aria-label="Fechar menu" style="color:var(--ivory); font-size:1.6rem;">&times;</button>
+      </div>
+      <ul class="mobile-drawer-links">
+        <li><a href="#atuacao" class="mobile-nav-link">Áreas de Atuação</a></li>
+        <li><a href="#triagem" class="mobile-nav-link">Pré-Atendimento 24h</a></li>
+        <li><a href="#avaliacoes" class="mobile-nav-link">Avaliações Google</a></li>
+        <li><a href="#contato" class="mobile-nav-link">Localização &amp; Horários</a></li>
+      </ul>
+    </div>
+    <a href="https://wa.me/5511987703110?text=Ol%C3%A1%20Dr.%20Lucas%20Garcia%2C%20preciso%20de%20atendimento." target="_blank" rel="noopener" class="btn btn-wa" style="width:100%;">
+      Falar no WhatsApp
+    </a>
+  </div>
+
+  <main id="inicio">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="google-badge">
+            <span class="google-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <span>5,0 &bull; 147 avaliações no Google</span>
+          </div>
+          <h1 class="hero-title">
+            Advocacia clara, <em>serena e firme</em> na defesa dos seus direitos.
+          </h1>
+          <p class="hero-desc">
+            <strong>Dr. Lucas Garcia</strong> — Especialista em <strong>Direito Trabalhista, Previdenciário (INSS) e Cível</strong>. Atendimento presencial em Itapevi/SP e atuação digital em todo o Brasil.
+          </p>
+          <div class="hero-cta">
+            <a href="#triagem" class="btn btn-gold">Iniciar Pré-Atendimento 24h</a>
+            <a href="tel:+5511987703110" class="btn btn-outline-light">Ligar: (11) 98770-3110</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong>5,0 ★ Google</strong>
+              <span>147 avaliações de clientes</span>
+            </div>
+            <div class="metric-item">
+              <strong>3 Pilares</strong>
+              <span>Trabalhista, INSS e Cível</span>
+            </div>
+            <div class="metric-item">
+              <strong>Todo o Brasil</strong>
+              <span>Sede em Itapevi/SP e online</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img src="hero.jpg" alt="Escritório Lucas Garcia Advogado" />
+          <div class="hero-visual-bar">
+            <div>
+              <small>ATENDIMENTO DIRETO</small>
+              <p>Explique seu caso em 1 minuto e envie direto ao WhatsApp.</p>
+            </div>
+            <a href="#triagem" class="btn btn-gold" style="padding:10px 16px; font-size:0.8rem;">Começar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Practice Areas -->
+    <section class="section" id="atuacao">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Especialidades</span>
+            <h2 class="section-title" style="margin-top:10px;">
+              Atuação focada no que <em>realmente importa</em> para você.
+            </h2>
+          </div>
+          <p>
+            Cada área conta com análise minuciosa de documentos e acompanhamento transparente do início ao fim.
+          </p>
+        </div>
+
+        <div class="areas-grid">
+          <article class="area-card reveal">
+            <div>
+              <span class="area-tag">Área // 01</span>
+              <h3>Direito Trabalhista</h3>
+              <ul class="area-list">
+                <li>Verbas rescisórias e horas extras</li>
+                <li>Rescisão indireta e reversão de justa causa</li>
+                <li>Reconhecimento de vínculo e trabalho sem registro</li>
+                <li>Assédio moral, acidentes e exames admissionais</li>
+              </ul>
+            </div>
+            <a href="#triagem" class="area-link quick-triage" data-area="Direito Trabalhista">Analisar caso trabalhista &rarr;</a>
+          </article>
+
+          <article class="area-card reveal">
+            <div>
+              <span class="area-tag">Área // 02</span>
+              <h3>Previdenciário (INSS)</h3>
+              <ul class="area-list">
+                <li>Aposentadorias (idade, tempo e especial)</li>
+                <li>Auxílio-doença e aposentadoria por invalidez</li>
+                <li>BPC / LOAS (idoso e pessoa com deficiência)</li>
+                <li>Pensão por morte e revisão de benefícios</li>
+              </ul>
+            </div>
+            <a href="#triagem" class="area-link quick-triage" data-area="Previdenciário INSS">Analisar benefício INSS &rarr;</a>
+          </article>
+
+          <article class="area-card reveal">
+            <div>
+              <span class="area-tag">Área // 03</span>
+              <h3>Direito Cível, Família &amp; Consumidor</h3>
+              <ul class="area-list">
+                <li>Contratos, cobranças e indenizações</li>
+                <li>Divórcio, pensão alimentícia e guarda</li>
+                <li>Inventários e regularização patrimonial</li>
+                <li>Direito do Consumidor e negativações indevidas</li>
+              </ul>
+            </div>
+            <a href="#triagem" class="area-link quick-triage" data-area="Direito Cível / Família">Analisar caso cível &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 24/7 Interactive Triage -->
+    <section class="section section-alt" id="triagem">
+      <div class="container triage-grid">
+        <div class="reveal">
+          <span class="eyebrow">Pré-Atendimento Online 24h</span>
+          <h2 class="section-title" style="margin:10px 0 16px;">
+            Seu atendimento começa agora, <em>sem esperar na linha</em>.
+          </h2>
+          <p style="color:var(--ink-muted); margin-bottom:18px;">
+            Responda 2 etapas rápidas para que o Dr. Lucas Garcia receba o resumo do seu caso já organizado no WhatsApp <strong>(11) 98770-3110</strong>.
+          </p>
+          <p style="font-size:0.9rem; color:var(--ink-muted);">
+            <strong>Atendimento presencial:</strong> R. Pedro Luís Garcia, 122 — Itapevi/SP<br />
+            <strong>Atendimento digital:</strong> em todo o Brasil.
+          </p>
+        </div>
+
+        <div class="triage-widget reveal">
+          <div class="triage-progress">
+            <span class="triage-step-label" id="triageStepLabel">ETAPA 1 DE 2 &bull; ESCOLHA A ÁREA</span>
+            <div class="triage-dots">
+              <span class="triage-dot active" data-dot="1"></span>
+              <span class="triage-dot" data-dot="2"></span>
+            </div>
+          </div>
+
+          <!-- Step 1 -->
+          <div class="triage-panel active" data-step="1">
+            <h3 class="triage-q">Qual é a sua necessidade jurídica hoje?</h3>
+            <div class="option-grid" id="areaOptions">
+              <button type="button" class="option-btn selected" data-val="Direito Trabalhista">Direito Trabalhista</button>
+              <button type="button" class="option-btn" data-val="Previdenciário INSS">Previdenciário (INSS)</button>
+              <button type="button" class="option-btn" data-val="Direito Cível / Família">Direito Cível / Família</button>
+              <button type="button" class="option-btn" data-val="Direito do Consumidor">Direito do Consumidor</button>
+            </div>
+            <div class="form-group">
+              <label for="tModalidade">Como prefere ser atendido?</label>
+              <select id="tModalidade">
+                <option value="Pelo WhatsApp / Online (Todo o Brasil)">Pelo WhatsApp / Online (Todo o Brasil)</option>
+                <option value="Presencial em Itapevi/SP">Presencial em Itapevi/SP</option>
+              </select>
+            </div>
+            <div class="triage-nav">
+              <span></span>
+              <button type="button" class="btn btn-onyx" id="nextTo2">Continuar &rarr;</button>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="triage-panel" data-step="2">
+            <h3 class="triage-q">Seus dados para envio direto:</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="tNome">Seu nome</label>
+                <input type="text" id="tNome" placeholder="Nome completo" required />
+              </div>
+              <div class="form-group">
+                <label for="tFone">Seu WhatsApp</label>
+                <input type="tel" id="tFone" placeholder="(11) 90000-0000" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="tResumo">Conte brevemente o que aconteceu</label>
+              <textarea id="tResumo" rows="3" placeholder="Ex.: Fui demitido recentemente / Meu benefício do INSS foi negado..."></textarea>
+            </div>
+            <div class="triage-nav">
+              <button type="button" class="btn" style="color:var(--ink-muted); padding-left:0;" id="backTo1">&larr; Voltar</button>
+              <button type="button" class="btn btn-wa" id="sendTriageBtn">Enviar para o WhatsApp &rarr;</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Google Reviews + Article -->
+    <section class="section" id="avaliacoes">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Avaliações Verificadas no Google</span>
+            <h2 class="section-title" style="margin-top:10px;">
+              Nota <em>5,0</em> com 147 clientes satisfeitos.
+            </h2>
+          </div>
+          <p>
+            Depoimentos reais publicados no perfil do escritório no Google.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div>
+              <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <blockquote>
+                “Um doutor super compreensivo, sabe conversar, esclarece todas as dúvidas, um excelente advogado, muito educado, tranquilo, muito bem estudado. Eu recomendo quantas vezes for necessário sem medo de errar.”
+              </blockquote>
+            </div>
+            <div class="review-author">
+              <strong>Léia P</strong>
+              <span>AVALIAÇÃO GOOGLE 5,0 ★</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <blockquote>
+                “Atendimento cordial, profissional com vasto conhecimento. Na esfera civil proporciona ao cliente segurança e transparência. Todos os processos que deixei nas mãos do Dr. Lucas foram sanados.”
+              </blockquote>
+            </div>
+            <div class="review-author">
+              <strong>Vanderlei O</strong>
+              <span>AVALIAÇÃO GOOGLE 5,0 ★</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <blockquote>
+                “Um advogado que trata com seriedade e atenção o seu caso, dando todo o respaldo e suporte necessário para o cliente e total atenção nos processos, passando tranquilidade e confiança.”
+              </blockquote>
+            </div>
+            <div class="review-author">
+              <strong>Christian B</strong>
+              <span>AVALIAÇÃO GOOGLE 5,0 ★</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Featured Article from his real blog -->
+        <div class="article-feature reveal">
+          <div>
+            <small>ARTIGO INFORMATIVO &bull; DIREITO TRABALHISTA</small>
+            <h3>A empresa pode exigir que eu faça exame admissional pagando do meu bolso?</h3>
+            <p>
+              Pela CLT (art. 168), os exames médicos admissionais, periódicos e demissionais são de responsabilidade e custo integral do empregador. Passou por isso? Fale com nossa equipe.
+            </p>
+          </div>
+          <a href="https://wa.me/5511987703110?text=Ol%C3%A1%20Dr.%20Lucas%2C%20li%20sobre%20o%20exame%20admissional%20e%20tenho%20uma%20d%C3%BAvida%20trabalhista." target="_blank" rel="noopener" class="btn btn-gold">
+            Tirar Dúvida Trabalhista
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Hours -->
+    <section class="section section-alt" id="contato">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Localização &amp; Horários</span>
+            <h2 class="section-title" style="margin-top:10px;">
+              Visite o escritório em <em>Itapevi/SP</em> ou fale online.
+            </h2>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <small>Endereço</small>
+            <h3>Itapevi / SP</h3>
+            <p>R. Pedro Luís Garcia, 122<br />Itapevi/SP — CEP 06653-087</p>
+            <p style="margin-top:12px;">
+              <a href="https://www.google.com/maps/search/?api=1&query=R.+Pedro+Luis+Garcia,+122+Itapevi+SP+06653-087" target="_blank" rel="noopener" style="color:var(--gold-dark); font-weight:600;">
+                Abrir no Google Maps &rarr;
+              </a>
+            </p>
+          </div>
+
+          <div class="contact-card reveal">
+            <small>Atendimento Direto</small>
+            <h3>Telefone &amp; WhatsApp</h3>
+            <p><strong>WhatsApp / Celular:</strong><br /><a href="https://wa.me/5511987703110" target="_blank" rel="noopener" style="color:var(--wa); font-weight:700;">+55 (11) 98770-3110</a></p>
+            <p style="margin-top:10px;"><strong>Abrangência:</strong><br />Atendimento presencial em Itapevi/SP e digital em todo o Brasil.</p>
+          </div>
+
+          <div class="contact-card reveal">
+            <small>Horário de Funcionamento</small>
+            <h3>Atendimento</h3>
+            <ul class="hours-list">
+              <li><span>Segunda a Sexta</span><strong>08:30 – 19:00</strong></li>
+              <li><span>Sábado</span><strong>09:00 – 14:00</strong></li>
+              <li><span>Domingo</span><strong>Fechado (Triagem Online 24h)</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Lucas Garcia Advogado</div>
+          <p style="font-size:0.9rem; max-width:38ch;">
+            Especialista em Direito Trabalhista, Previdenciário INSS e Cível. Atuação em Itapevi/SP e todo o Brasil.
+          </p>
+        </div>
+
+        <div>
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#atuacao">Áreas de Atuação</a></li>
+            <li><a href="#triagem">Pré-Atendimento 24h</a></li>
+            <li><a href="#avaliacoes">Avaliações (5,0 ★)</a></li>
+            <li><a href="#contato">Localização &amp; Horários</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="https://wa.me/5511987703110" target="_blank" rel="noopener">WhatsApp: (11) 98770-3110</a></li>
+            <li>R. Pedro Luís Garcia, 122 — Itapevi/SP</li>
+            <li>[PLACEHOLDER: OAB/SP 000.000]</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="year"></span> Lucas Garcia Advogado. Todos os direitos reservados.</span>
+        <span>CEP 06653-087 &bull; Itapevi/SP</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/5511987703110?text=Ol%C3%A1%20Dr.%20Lucas%20Garcia%2C%20gostaria%20de%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener" class="wa-float" aria-label="Falar no WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .1 5.37.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.24-1.64a11.9 11.9 0 0 0 5.82 1.49h.01c6.59 0 11.96-5.37 11.96-11.96 0-3.19-1.24-6.19-3.51-8.41zm-8.46 18.35h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.7.97.99-3.61-.24-.37a9.89 9.89 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.47-4.44 9.91-9.92 9.91z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      const drawer = document.getElementById('mobileDrawer');
+      const openBtn = document.getElementById('openMenuBtn');
+      const closeBtn = document.getElementById('closeMenuBtn');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function setDrawer(open) {
+        drawer.classList.toggle('open', open);
+        drawer.setAttribute('aria-hidden', String(!open));
+        document.body.style.overflow = open ? 'hidden' : '';
+      }
+      openBtn.addEventListener('click', () => setDrawer(true));
+      closeBtn.addEventListener('click', () => setDrawer(false));
+      mobileLinks.forEach((l) => l.addEventListener('click', () => setDrawer(false)));
+
+      // 2-step triage
+      const WHATSAPP_NUMBER = '5511987703110';
+      let selectedArea = 'Direito Trabalhista';
+
+      const areaBtns = document.querySelectorAll('#areaOptions .option-btn');
+      areaBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          areaBtns.forEach((b) => b.classList.remove('selected'));
+          btn.classList.add('selected');
+          selectedArea = btn.getAttribute('data-val');
+        });
+      });
+
+      const panels = document.querySelectorAll('.triage-panel');
+      const dots = document.querySelectorAll('.triage-dot');
+      const stepLabel = document.getElementById('triageStepLabel');
+
+      function goToStep(step) {
+        panels.forEach((p) => p.classList.toggle('active', Number(p.getAttribute('data-step')) === step));
+        dots.forEach((d) => d.classList.toggle('active', Number(d.getAttribute('data-dot')) <= step));
+        stepLabel.textContent = step === 1 ? 'ETAPA 1 DE 2 • ESCOLHA A ÁREA' : 'ETAPA 2 DE 2 • ENVIO PARA WHATSAPP';
+      }
+
+      document.getElementById('nextTo2').addEventListener('click', () => goToStep(2));
+      document.getElementById('backTo1').addEventListener('click', () => goToStep(1));
+
+      document.querySelectorAll('.quick-triage').forEach((link) => {
+        link.addEventListener('click', () => {
+          const area = link.getAttribute('data-area');
+          selectedArea = area;
+          areaBtns.forEach((b) => b.classList.toggle('selected', b.getAttribute('data-val') === area));
+          goToStep(2);
+        });
+      });
+
+      document.getElementById('sendTriageBtn').addEventListener('click', () => {
+        const nome = document.getElementById('tNome').value.trim();
+        const fone = document.getElementById('tFone').value.trim();
+        const modalidade = document.getElementById('tModalidade').value;
+        const resumo = document.getElementById('tResumo').value.trim() || 'Gostaria de agendar um atendimento.';
+
+        if (!nome || !fone) {
+          alert('Por favor, preencha seu nome e WhatsApp.');
+          return;
+        }
+
+        const msg =
+          `Olá Dr. Lucas Garcia, vim pelo site.%0A%0A` +
+          `*Nome:* ${encodeURIComponent(nome)}%0A` +
+          `*WhatsApp:* ${encodeURIComponent(fone)}%0A` +
+          `*Área:* ${encodeURIComponent(selectedArea)}%0A` +
+          `*Modalidade:* ${encodeURIComponent(modalidade)}%0A` +
+          `*Resumo:* ${encodeURIComponent(resumo)}`;
+
+        window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`, '_blank', 'noopener');
+      });
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.1 }
+        );
+        reveals.forEach((el) => observer.observe(el));
+      } else {
+        reveals.forEach((el) => el.classList.add('visible'));
+      }
+    })();
+  </script>
+</body>
+</html>
